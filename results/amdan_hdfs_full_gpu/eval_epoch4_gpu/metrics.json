@@ -1,0 +1,19 @@
+{
+  "test_roc_auc": 0.8675258104312997,
+  "test_pr_auc": 0.7974918610942726,
+  "test_f1": 0.8760262725779967,
+  "test_precision": 0.9405853314527504,
+  "test_recall": 0.8197602950215119,
+  "test_mcc": 0.8714196472920664,
+  "test_ece": 0.34589864407883747,
+  "test_roc_auc_ci_lower": 0.8600965161145722,
+  "test_roc_auc_ci_upper": 0.8752528424233231,
+  "test_pr_auc_ci_lower": 0.7880930733755898,
+  "test_pr_auc_ci_upper": 0.8078103792342342,
+  "latency_ms_mean": 1277.0505339200465,
+  "latency_ms_std": 31.904110059579754,
+  "latency_ms_p95": 1343.2405916501693,
+  "throughput_samples_per_sec": 200.4619184600158,
+  "gpu_memory_mb": 11859.89632,
+  "parameter_count_M": 16.513997
+}

@@ -1,0 +1,11 @@
+{
+  "checkpoint": "best_model_epoch1.pt",
+  "num_test_samples": 283,
+  "num_anomalies": 187,
+  "test_roc_auc": 0.9813,
+  "test_pr_auc": 0.9904,
+  "optimal_threshold": 0.05,
+  "test_f1": 0.9487,
+  "test_precision": 0.9113,
+  "test_recall": 0.9893
+}
