@@ -1,0 +1,98 @@
+data:
+  batch_size: 64
+  data_dir: /content/drive/MyDrive/AMDAN/data/hdfs
+  dataset: hdfs
+  eval_batch_size: 4
+  max_seq_len: 32
+  num_workers: 0
+  pin_memory: true
+  step_size: 1
+  test_ratio: 0.2
+  train_ratio: 0.7
+  val_ratio: 0.1
+  vocab_size: 30522
+  window_size: 20
+evaluation:
+  bootstrap_samples: 1000
+  calibration_bins: 15
+  num_seeds: 5
+experiment:
+  deterministic: true
+  name: amdan_hdfs
+  output_dir: results/
+  seed: 42
+inference:
+  batch_size: 256
+  threshold: 0.5
+  use_tta: false
+logging:
+  log_dir: results/logs/
+  use_tensorboard: true
+  use_wandb: false
+  wandb_entity: ''
+  wandb_project: amdan
+loss:
+  contrastive_weight: 0.0
+  lambda_calibration: 0.1
+  lambda_cls: 1.0
+  lambda_contrastive: 0.3
+  lambda_ode_reg: 0.1
+  lambda_recon: 0.5
+  use_contrastive: false
+model:
+  char_embed_dim: 32
+  char_filters:
+  - 64
+  - 128
+  - 256
+  char_kernel_sizes:
+  - 3
+  - 5
+  - 7
+  contrastive_dim: 128
+  contrastive_temperature: 0.07
+  d_model: 256
+  dim_feedforward: 1024
+  dropout: 0.1
+  energy_hidden: 128
+  gnn_heads: 4
+  gnn_hidden: 256
+  gnn_layers: 2
+  gnn_type: graphsage
+  interaction_gamma_init: 1.0
+  max_position: 512
+  mc_dropout_samples: 10
+  nhead: 8
+  num_encoder_layers: 4
+  num_heads: 3
+  ode_adjoint: true
+  ode_atol: 0.0001
+  ode_hidden: 256
+  ode_layers: 3
+  ode_method: euler
+  ode_rtol: 0.001
+  recon_bottleneck: 64
+  recon_hidden: 512
+  uncertainty_hidden: 64
+  use_ensemble: true
+  use_graph: true
+  use_interaction: true
+  use_ode: true
+  use_uncertainty: true
+output_dir: /content/drive/MyDrive/AMDAN/results/
+training:
+  batch_size: 64
+  checkpoint_every: 5
+  distributed: false
+  early_stopping_metric: val_pr_auc
+  early_stopping_patience: 5
+  epochs: 1
+  eval_batch_size: 4
+  grad_accum_steps: 2
+  grad_clip: 1.0
+  log_every: 50
+  lr: 1.0e-05
+  mixed_precision: true
+  scheduler: cosine
+  warmup_steps: 500
+  weight_decay: 0.0001
